@@ -1,87 +1,65 @@
 # 🌍 CodeAlpha Language Translation Tool
 
-## About the Project
-The Language Translation Tool is an Artificial Intelligence internship project developed using Python and Streamlit.
+A simple and user-friendly Language Translation Tool developed using Python and Streamlit as part of the CodeAlpha AI Internship.
 
-It allows users to translate text between multiple languages through a simple and user-friendly web interface.
+## 📌 Project Overview
 
-## Features
-- Translate text between multiple languages.
-- Select source and target languages.
-- Copy translated text with one click.
-- Listen to translated text using Text-to-Speech.
-- Download translated text.
-- Modern and responsive user interface.
-- Error handling for translation failures.
+This application allows users to translate text between supported languages using Argos Translate, an open-source machine translation library.
 
-## Technologies Used
+## ✨ Features
+
+- Simple and attractive Streamlit interface
+- English to Hindi translation support
+- Automatic translation model installation
+- Copy translated text
+- Listen to translated text using browser speech synthesis
+- Download translated text as a TXT file
+- Input validation and error handling
+- No API key required
+
+## 🛠️ Technologies Used
+
 - Python
 - Streamlit
-- Deep Translator
-- MyMemory Translation Service
+- Argos Translate
 - HTML, CSS and JavaScript
 
-## Installation and Setup
+## ⚙️ Installation
 
 1. Clone the repository:
 
-```bash
-git clone https://github.com/Ajay-5423/CodeAlpha_LanguageTranslationTool.git
-```
+   ```bash
+   git clone https://github.com/Ajay-5423/CodeAlpha_LanguageTranslationTool.git
+   ```
 
 2. Open the project folder:
 
-```bash
-cd CodeAlpha_LanguageTranslationTool
-```
+   ```bash
+   cd CodeAlpha_LanguageTranslationTool
+   ```
 
-3. Create a virtual environment:
+3. Install dependencies:
 
-```bash
-python -m venv .venv
-```
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-4. Activate the environment on Windows:
+4. Run the application:
 
-```bash
-.venv\Scripts\activate
-```
+   ```bash
+   python -m streamlit run app.py
+   ```
 
-5. Install dependencies:
+## 🌐 Live Application
 
-```bash
-pip install -r requirements.txt
-```
+[Open Language Translation Tool](https://codealphalanguagetranslationtool-xmyubgebxx3jckplj8jyqr.streamlit.app/)
 
-6. Run the application:
+## 👨‍💻 Author
 
-```bash
-python -m streamlit run app.py
-```
+**Ajay Gangwar**
 
-7. Open the local URL displayed in your terminal.
+GitHub: [Ajay-5423](https://github.com/Ajay-5423)
 
-## Project Structure
+## 🎓 Internship
 
-```text
-CodeAlpha_LanguageTranslationTool/
-│
-├── app.py
-├── requirements.txt
-└── README.md
-```
-
-## Internship Information
-
-**Organization:** CodeAlpha
-
-**Domain:** Artificial Intelligence
-
-**Project:** Task 1 - Language Translation Tool
-
-## Author
-GitHub: https://github.com/Ajay-5423
-
----
-
-Developed as part of the CodeAlpha Artificial Intelligence Internship.
+CodeAlpha AI Internship
